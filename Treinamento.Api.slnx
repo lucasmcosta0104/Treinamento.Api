@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Treinamento.Api/Treinamento.Api.csproj" />
+  <Project Path="Treinamento.Domain/Treinamento.Domain.csproj" />
+  <Project Path="Treinamento.Infrastructure/Treinamento.Infrastructure.csproj" />
+  <Project Path="Treinamento.Service/Treinamento.Service.csproj" />
+</Solution>

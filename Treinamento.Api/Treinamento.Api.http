@@ -1,0 +1,6 @@
+@Treinamento.Api_HostAddress = http://localhost:5092
+
+GET {{Treinamento.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
